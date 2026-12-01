@@ -5,7 +5,7 @@
 //    con cada versiÃ³n, asÃ­ que lo guardado nunca queda viejo, y la app abre sin esperar
 //    a descargarlo otra vez.
 // Al publicar una versiÃ³n nueva, cambie CACHE para que los telÃ©fonos borren lo anterior.
-const CACHE = "sici-next-v11";
+const CACHE = "sici-next-v12";
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", e => e.waitUntil(
   caches.keys().then(k => Promise.all(k.filter(n => n !== CACHE).map(n => caches.delete(n)))).then(() => self.clients.claim())));
