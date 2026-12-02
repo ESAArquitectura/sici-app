@@ -1,7 +1,7 @@
 :HL["/sici-app/_next/static/chunks/38d59b4o76t51.css","style"]
-:HL["/sici-app/_next/static/chunks/08nm3y_beo93q.css","style"]
+:HL["/sici-app/_next/static/chunks/3le4e962je8cd.css","style"]
 :HL["/sici-app/_next/static/chunks/1w9tt7d0c967o.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Work+Sans:wght@400;500&display=swap","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"comunicacion","h":96,"c":"$Q2"}]]
-0:{"b":"ZlLhE7etmY8pWd_T7ot6w","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"M2Uk6sFX0S2AtCimP-BQX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
